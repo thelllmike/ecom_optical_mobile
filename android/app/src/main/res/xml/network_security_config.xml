@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  network_security_config.xml
+  ===========================
+  Allows cleartext (HTTP) traffic for DEV mode.
+
+  HOW TO ACTIVATE:
+  In android/app/src/main/AndroidManifest.xml, add to <application>:
+    android:networkSecurityConfig="@xml/network_security_config"
+
+  IMPORTANT: Before releasing to production, change
+  cleartextTrafficPermitted to "false".
+-->
+<network-security-config>
+
+  <!-- DEV: Allow all cleartext HTTP (needed for LAN IP http://192.168.x.x) -->
+  <!-- PROD: Change to cleartextTrafficPermitted="false" -->
+  <base-config cleartextTrafficPermitted="true">
+    <trust-anchors>
+      <certificates src="system" />
+    </trust-anchors>
+  </base-config>
+
+</network-security-config>

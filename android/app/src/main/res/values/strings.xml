@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Anura Optical</string>
+    <string name="title_activity_main">Anura Optical</string>
+    <string name="package_name">com.anuraoptical.app</string>
+    <string name="custom_url_scheme">com.anuraoptical.app</string>
+</resources>
